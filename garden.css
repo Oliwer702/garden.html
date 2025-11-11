@@ -1,0 +1,52 @@
+/* Grundinställningar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  /* Header */
+  header {
+    background-color: #e0e0e0;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  /* Main: innehåller Menu och Content */
+  .main {
+    display: flex;
+    flex: 1;
+  }
+  
+  /* Menu */
+  nav {
+    background-color: #c0c0c0;
+    padding: 20px;
+    width: 200px;
+    font-weight: bold;
+  }
+  
+  /* Content */
+  section {
+    background-color: #ffffff;
+    padding: 20px;
+    flex: 1;
+    font-weight: bold;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #e0e0e0;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+  }
